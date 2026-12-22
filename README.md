@@ -1,4 +1,5 @@
 # Multivariate Time Series Forecasting
+## Accepted as a poster @ EEML '26
 
 This repository contains a focused iTransformer-based workflow for multivariate time series forecasting.
 
